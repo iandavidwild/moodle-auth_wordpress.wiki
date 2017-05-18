@@ -1,5 +1,3 @@
-# Configuring WordPress and Moodle
-
 On this page we describe the steps required to configure WordPress to Moodle OAuth authentication. We assume you have already installed moodle-auth_wordpress in Moodle.
 
 ## WordPress configuration
