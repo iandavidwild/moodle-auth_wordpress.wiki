@@ -1,0 +1,2 @@
+Moodle will begin the authentication process when a user clicks on a link to Moodle in WordPress, so in order to test the WordPress OAuth Server, and Moodle plugin, configuration it is best to create a new WordPress user (check out the WordPress documentation <https://make.wordpress.org/support/user-manual/customizing-wordpress/managing-users-on-your-wordpress-site/adding-users-to-your-wordpress-site/ here> and ensured that they don't yet have a user account in Moodle.
+
